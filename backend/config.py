@@ -17,6 +17,8 @@ class Config:
     JWT_ACCESS_TOKEN_EXPIRES = timedelta(hours=24)
     
     # CORS configuration
+    # Allow multiple origins for development and production
+    CORS_ORIGINS = os.getenv('CORS_ORIGINS', 'http://localhost:3000,https://*.vercel.app').split(',')
     CORS_HEADERS = 'Content-Type'
     
     # OpenAI configuration

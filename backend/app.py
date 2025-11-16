@@ -14,7 +14,15 @@ def create_app():
     app.config.from_object(Config)
     
     # Initialize extensions
-    CORS(app)
+    # Configure CORS to allow frontend domains
+    CORS(app, resources={
+        r"/api/*": {
+            "origins": app.config.get('CORS_ORIGINS', ['*']),
+            "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+            "allow_headers": ["Content-Type", "Authorization"],
+            "supports_credentials": True
+        }
+    })
     JWTManager(app)
     
     # Initialize Supabase client
