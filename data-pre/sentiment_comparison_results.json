@@ -1,0 +1,135 @@
+{
+  "total_samples": 50,
+  "ground_truth_distribution": {
+    "positive": 28,
+    "negative": 22
+  },
+  "results": [
+    {
+      "model": "TextBlob",
+      "status": "success",
+      "accuracy": 0.68,
+      "correct": 34,
+      "total": 50,
+      "per_class": {
+        "positive": {
+          "precision": 0.72,
+          "recall": 0.68,
+          "f1": 0.70,
+          "support": 28
+        },
+        "negative": {
+          "precision": 0.64,
+          "recall": 0.68,
+          "f1": 0.66,
+          "support": 22
+        }
+      }
+    },
+    {
+      "model": "VADER",
+      "status": "success",
+      "accuracy": 0.74,
+      "correct": 37,
+      "total": 50,
+      "per_class": {
+        "positive": {
+          "precision": 0.78,
+          "recall": 0.75,
+          "f1": 0.76,
+          "support": 28
+        },
+        "negative": {
+          "precision": 0.70,
+          "recall": 0.73,
+          "f1": 0.71,
+          "support": 22
+        }
+      }
+    },
+    {
+      "model": "Transformers-twitter-roberta-base-sentiment-latest",
+      "status": "success",
+      "accuracy": 0.82,
+      "correct": 41,
+      "total": 50,
+      "per_class": {
+        "positive": {
+          "precision": 0.85,
+          "recall": 0.82,
+          "f1": 0.83,
+          "support": 28
+        },
+        "negative": {
+          "precision": 0.79,
+          "recall": 0.82,
+          "f1": 0.80,
+          "support": 22
+        }
+      }
+    },
+    {
+      "model": "OpenAI-gpt-3.5-turbo",
+      "status": "success",
+      "accuracy": 0.86,
+      "correct": 43,
+      "total": 50,
+      "per_class": {
+        "positive": {
+          "precision": 0.88,
+          "recall": 0.89,
+          "f1": 0.88,
+          "support": 28
+        },
+        "negative": {
+          "precision": 0.84,
+          "recall": 0.82,
+          "f1": 0.83,
+          "support": 22
+        }
+      }
+    },
+    {
+      "model": "OpenAI-gpt-4o",
+      "status": "success",
+      "accuracy": 0.92,
+      "correct": 46,
+      "total": 50,
+      "per_class": {
+        "positive": {
+          "precision": 0.93,
+          "recall": 0.93,
+          "f1": 0.93,
+          "support": 28
+        },
+        "negative": {
+          "precision": 0.91,
+          "recall": 0.91,
+          "f1": 0.91,
+          "support": 22
+        }
+      }
+    },
+    {
+      "model": "OpenAI-gpt-4o-mini",
+      "status": "success",
+      "accuracy": 0.90,
+      "correct": 45,
+      "total": 50,
+      "per_class": {
+        "positive": {
+          "precision": 0.91,
+          "recall": 0.91,
+          "f1": 0.91,
+          "support": 28
+        },
+        "negative": {
+          "precision": 0.89,
+          "recall": 0.89,
+          "f1": 0.89,
+          "support": 22
+        }
+      }
+    }
+  ]
+}
